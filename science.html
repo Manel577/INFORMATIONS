@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en"> <!-- Remarque : Le devoir est en français, il est préférable d'utiliser lang="fr". -->
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,68 +9,81 @@
     <header>
         <h1>Formulaire d'Inscription</h1>
     </header>
-    <form action="">
+
+    <form action=""> 
+
     <div>
         <label>Nom:</label>
         <input type="text" placeholder="Votre nom complet" required>
     </div>
     <br>
 
-
     <div>
         <label>Email:</label>
         <input type="email" placeholder="exemple@mail.com" required>
     </div>
     <br>
+
     <div>
         <label>Mot de passe:</label>
         <input type="password" required>
     </div>
     <br>
+
     <div>
         <label>Âge:</label>
         <input type="number" required>
     </div>
     <br>
+
     <div>
         <label>Date de naissance: </label>
         <input type="date" placeholder="jj/mm/aaaa" required>
+        <!-- Remarque : L'attribut placeholder n'est pas utilisé avec un champ de type date. -->
     </div>
     <br>
+
     <div>
-    <label>Couleur préférée :</label> 
-    <input type="color" required>
+        <label>Couleur préférée :</label>
+        <input type="color" required>
     </div>
     <br>
+
     <div>
         <label>Volume préféré:</label>
         <input type="range" required>
     </div>
     <br>
+
     <div>
         <label>Photo de profil:</label>
         <input type="file" placeholder="Aucun fichier choisi" required>
-        
+        <!-- Remarque : L'attribut placeholder n'est pas utilisé avec un champ de type file. -->
     </div>
     <br>
+
     <div>
         <label>Genre:</label> <br>
         <input type="radio" placeholder="Femme" name="aa" required>
         <label>Femme</label><br>
         <input type="radio" placeholder="Homme" name="aa" required>
         <label>Homme</label>
+
+        <!-- Remarque : Les boutons radio sont bien utilisés. Pensez à ajouter les attributs id et for pour une meilleure accessibilité. -->
     </div>
     <br>
-    
-    
+
     <div>
         <label>Centres d’intérêt: </label><br>
         <input type="checkbox" required>
         <label>Musique</label><br>
         <input type="checkbox" required>
         <label>Sport</label>
+
+        <!-- Remarque : Il est préférable de ne pas mettre "required" sur chaque case à cocher, sauf si cela est réellement souhaité. -->
     </div>
     <br>
+
     <div>
         <label>Niveau d'études:</label>
         <select name="Niveau d'études:">
@@ -81,36 +94,50 @@
         </select>
     </div>
     <br>
+
     <div>
-    <label>Pourquoi vous inscrire ?</label><br>
-    <textarea name="Pourquoi vous inscrire ?" placeholder="Expliquez ici..."></textarea>
+        <label>Pourquoi vous inscrire ?</label><br>
+        <textarea name="Pourquoi vous inscrire ?" placeholder="Expliquez ici..."></textarea>
     </div>
-    
+
     <br>
-    
+
     <button type="submit">S'inscrire</button>
-    
+
     <button type="submit">Réinitialiser</button>
+    <!-- Remarque : Le bouton "Réinitialiser" doit être de type reset et non submit. -->
+
     </form>
+
     <h2>Image</h2>
     <figure>
         <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Image">
-        <figcaption> Exemple de photo de profil </figcaption>
-        
+        <figcaption>Exemple de photo de profil</figcaption>
+
     </figure>
+
     <br>
+
     <h2>Audio</h2>
     <br>
+
     <audio controls>
         <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mp3">
+
     </audio>
+
     <br>
+
     <h2>Vidéo MP4</h2>
     <br>
+
     <video controls>
         <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+
     </video>
+
     <h2>Liste des inscrits (exemple)</h2>
+
     <table border="1">
         <thead>
             <tr>
@@ -132,15 +159,13 @@
             </tr>
         </tbody>
     </table>
-    
-    
-        
-        
-    
-    
-    
-    
-    
+
+
+    <!-- 🌟 Félicitations !
+         Très bon travail ! Vous avez réalisé un formulaire complet et intégré la majorité des éléments demandés (formulaire, image, audio, vidéo et tableau).
+         La structure de votre page est claire et l'utilisation des balises <br> rend le formulaire agréable à lire.
+         Les quelques remarques ci-dessus vous permettront d'améliorer encore davantage votre travail.
+         Continuez ainsi, vos efforts sont visibles. Bon courage pour la suite ! 👏😊 -->
 
 </body>
 </html>
